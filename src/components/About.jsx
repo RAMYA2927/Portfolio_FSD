@@ -53,7 +53,7 @@ const About = () => {
             className="space-y-6"
           >
             <p className="text-lg text-gray-700 dark:text-gray-200 leading-relaxed">
-              Motivated and detail-oriented <strong className="text-gray-900 dark:text-white">AI/ML Software Engineer (Fresher)</strong> with 
+              Motivated and detail-oriented <strong className="text-gray-900 dark:text-white">Full Stack Developer (Fresher)</strong> with 
               strong foundations in machine learning, Python, and web development. Passionate about 
               building innovative and user-friendly applications using React, Tailwind CSS, and modern 
               technologies.
@@ -65,7 +65,7 @@ const About = () => {
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-full text-sm font-medium">
-                AI/ML Engineer
+                Full Stack Developer
               </span>
               <span className="px-4 py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300 rounded-full text-sm font-medium">
                 Web Developer

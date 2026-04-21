@@ -61,7 +61,7 @@ const Hero = () => {
 
           <motion.div variants={itemVariants}>
             <h2 className="text-2xl md:text-4xl font-semibold text-gray-700 dark:text-gray-300 mb-6">
-              AI/ML Software Engineer & Web Developer
+              Full Stack Developer & Web Developer
             </h2>
           </motion.div>
 
